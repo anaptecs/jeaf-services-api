@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE Root PUBLIC "MessageData" "MessageData.dtd">
+<Root>
+    <ClassInfo author="JEAF Development Team" className="SystemManagementMessages" description="Class contains all constants for messages of project JEAF System Management Services." package="com.anaptecs.jeaf.services.systemmanagement" version="1.0" />
+    <MessageFolder name="System Management Messages">
+        <Message defaultText="The component ''{0}'' is not defined within the database. Please ensure that the database table ''{1}'' contains a row with the component id ''{2}''." description="Exceptions with this error code are thrown if a requested db property is not defined." messageID="4100" name="COMPONENT_NOT_DEFINED" traceLevel="ERROR" type="ERROR" />
+        <Message defaultText="The DBProperty ''{0}'' is not defined for the component with the ID ''{1}''." description="Exceptions with this error code are thrown if a requested db property is not defined." messageID="4101" name="PROPERTY_NOT_DEFINED" traceLevel="ERROR" type="ERROR" />
+        <Message defaultText="The property ''{0}'' already exists for the component ''{1}''." description="Exceptions with this error code are thrown if a requested property already exists for a component." messageID="4102" name="PROPERTY_ALREADY_EXISTS" traceLevel="ERROR" type="ERROR" />
+        <Message defaultText="The DBProperty ''{0}'' is not defined for the component with the ID ''{1}''." description="Exceptions with this error code are thrown if a requested db property is not defined." messageID="4103" name="APPLICATION_LOCALIZATION_ALREADY_EXISTS" traceLevel="ERROR" type="ERROR" />
+        <Message defaultText="The validity period ''{0}'' overlapps with existing period ''{1}''." description="Exceptions with this error code are thrown if a new validity period overlaps with an existing one." messageID="4104" name="VALIDITY_PERIODS_OVERLAP" traceLevel="ERROR" type="ERROR" />
+    </MessageFolder>
+</Root>
