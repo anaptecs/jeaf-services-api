@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+
+	<!-- Parent POM contains all general settings for building and releasing of all JEAF projects. -->
+	<parent>
+		<groupId>com.anaptecs.jeaf</groupId>
+		<artifactId>jeaf-module-project-parent</artifactId>
+		<version>1.9.1-SNAPSHOT</version>
+	</parent>
+
+	<groupId>com.anaptecs.jeaf.services</groupId>
+	<artifactId>jeaf-services-api-project</artifactId>
+	<version>1.8.1-SNAPSHOT</version>
+	<packaging>pom</packaging>
+	<name>JEAF Services API Project</name>
+	<description>Project provides the public interfaces of JEAF Services</description>
+	<url>https://www.anaptecs.de/jeaf</url>
+
+	<scm>
+		<connection>scm:git:https://bitbucket.org/anaptecs/jeaf-services-api.git</connection>
+		<developerConnection>scm:git:https://bitbucket.org/anaptecs/jeaf-services-api.git</developerConnection>
+		<url>https://bitbucket.org/anaptecs/jeaf-services-api.git</url>
+		<tag>HEAD</tag>
+	</scm>
+	
+	<distributionManagement>
+		<snapshotRepository>
+			<id>github</id>
+			<url>https://maven.pkg.github.com/anaptecs/jeaf-services-api</url>
+		</snapshotRepository>
+	</distributionManagement>
+
+	<properties>
+		<jeaf.x-fun.types.version>1.8.1-SNAPSHOT</jeaf.x-fun.types.version>
+		<jeaf.core.api.version>1.8.1-SNAPSHOT</jeaf.core.api.version>
+		<jeaf.security.api.version>1.8.1-SNAPSHOT</jeaf.security.api.version>
+		<jeaf.services.api.model.version>1.0.10-SNAPSHOT</jeaf.services.api.model.version>
+		
+		<maven.jeaf-generator-plugin.version>1.27.6-SNAPSHOT</maven.jeaf-generator-plugin.version>
+	</properties>
+
+	<modules>
+		<module>jeaf-migration-services</module>
+		<module>jeaf-scheduling-service-objects</module>
+		<module>jeaf-scheduling-services</module>
+		<module>jeaf-system-management-service-objects</module>
+		<module>jeaf-system-management-services</module>
+		<module>jeaf-user-management-service-objects</module>
+		<module>jeaf-user-management-services</module>
+		<module>jeaf-service-objects</module>
+		<module>jeaf-services</module>
+	</modules>
+	
+	<build>
+		<plugins>
+			<plugin>
+				<groupId>com.anaptecs.jeaf.generator</groupId>
+				<artifactId>jeaf-generator-maven-plugin</artifactId>
+				<version>${maven.jeaf-generator-plugin.version}</version>
+				<configuration>
+					<allowTypeWildcardsForGenerics>true</allowTypeWildcardsForGenerics>
+				</configuration>
+			</plugin>
+		
+		</plugins>
+	</build>
+
+</project>

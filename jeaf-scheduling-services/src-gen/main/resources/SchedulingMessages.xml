@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE Root PUBLIC "MessageData" "MessageData.dtd">
+<Root>
+    <ClassInfo author="JEAF Development Team" className="SchedulingMessages" description="Class for Error Codes for the Scheduling" package="com.anaptecs.jeaf.services.scheduling" version="1.0" />
+    <MessageFolder name="Scheduling Service">
+        <Message defaultText="NoExecutionStrategySetError: No Execution Strategy was set for the Task." description="Error code is used to indicate that no ExecutionStrategy was given for the Task." messageID="4000" name="NO_EXECUTION_STRATEGY_SET" traceLevel="ERROR" type="ERROR" />
+        <Message defaultText="ErrorDuringSerialization: Object could not be serialized due to an unexpected Error." description="Error code is used to indicate that the Serialization failed because of an IOException." messageID="4001" name="ERROR_DURING_SERIALIZATION" traceLevel="ERROR" type="ERROR" />
+        <Message defaultText="ErrorDuringDeSerialization: Object could not be deserialized due to an unexpected Error." description="Error code is used to indicate that the Deserialization failed because of an IOException." messageID="4002" name="ERROR_DURING_DESERIALIZATION" traceLevel="ERROR" type="ERROR" />
+        <Message defaultText="ErrorDuringDeSerializationClassNotFound: Object could not be deserialized due to an Class not found Error." description="Error code is used to indicate that the Deserialization failed because of an ClassNotFoundException." messageID="4003" name="ERROR_DURING_DESERIALIZATION_CLASS_NOT_FOUND" traceLevel="ERROR" type="ERROR" />
+        <Message defaultText="NoTaskFoundForUnscheduling: The Task which should be unscheduled could not be found." description="Error code is used to indicate that the Task which should be unscheduled could not be found." messageID="4004" name="NO_TASK_FOUND_FOR_UNSCHEDULING" traceLevel="ERROR" type="ERROR" />
+        <Message defaultText="ServiceClassIsNotScheduleableService: The ServiceClass of the Task does not implement the SchedulableService interface." description="Error code is used to indicate that the ServiceClass of the Task does not implement the SchedulableService interface." messageID="4005" name="SERVICE_CLASS_IS_NOT_SCHEDULEABLE_SERVICE" traceLevel="ERROR" type="ERROR" />
+        <Message defaultText="TaskIsNotLockedForExecution: Tasks which shall be executed in triggermode Time must be locked bevore Execution." description="Error code is used to indicate that the Task which is going to be executed must be locked." messageID="4006" name="TASK_IS_NOT_LOCKED_FOR_EXECUTION" traceLevel="ERROR" type="ERROR" />
+        <Message defaultText="TaskInWrongStateForLocking: Tasks which shall be executed must be in the State Scheduled to get a lock." description="Error code is used to indicate that the Task which is going to be executed must be locked and therefore needs to be scheduled." messageID="4007" name="TASK_IN_WRONG_STATE_FOR_LOCKING" traceLevel="ERROR" type="ERROR" />
+    </MessageFolder>
+</Root>
