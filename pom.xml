@@ -37,7 +37,7 @@
 		<jeaf.security.api.version>1.8.1-SNAPSHOT</jeaf.security.api.version>
 		<jeaf.services.api.model.version>1.0.10-SNAPSHOT</jeaf.services.api.model.version>
 		
-		<maven.jeaf-generator-plugin.version>1.27.6-SNAPSHOT</maven.jeaf-generator-plugin.version>
+		<maven.jeaf-generator-plugin.version>1.28.0</maven.jeaf-generator-plugin.version>
 	</properties>
 
 	<modules>
